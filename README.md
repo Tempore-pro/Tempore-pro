@@ -12,21 +12,26 @@ Hello world! I love tinkering with homelab projects, studying networking, and le
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <b>AI study plan</b><br>
       <img src="assets/badge-main-quest.svg" alt="Main quest"><br><br>
       Chapter 1 of 8: how models and agent loops work.<br>
       ▰▱▱▱▱▱▱▱ 1/8
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <b>Homelab upgrades</b><br>
       <img src="assets/badge-side-quest.svg" alt="Side quest"><br><br>
       Automated backups and one dashboard for every service.
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <b>Custom TV launcher</b><br>
       <img src="assets/badge-side-quest.svg" alt="Side quest"><br><br>
       A fast, ad-free home screen for my TV, designed by me and built with Claude Code.
+    </td>
+    <td width="25%" valign="top">
+      <b>Local models</b><br>
+      <img src="assets/badge-side-quest.svg" alt="Side quest"><br><br>
+      Running AI models on my own GPU. First model is live (gpt-oss 20B through Ollama); benchmarks and a second model are next.
     </td>
   </tr>
 </table>
@@ -34,7 +39,6 @@ Hello world! I love tinkering with homelab projects, studying networking, and le
 ## 📜 Upcoming quests
 
 - **CompTIA Network+** · the vendor-neutral foundation before CCNA
-- **Local models** · running bigger models at home, past the GPU's memory
 - **NAS build** · storage for the homelab
 
 ## 🔒 Locked quests
@@ -53,6 +57,12 @@ Hello world! I love tinkering with homelab projects, studying networking, and le
       <img src="assets/badge-complete.svg" alt="Complete"><br>
       A Raspberry Pi at a family member's house, managed from a distance with nothing exposed to the internet.<br>
       <sub>Ubuntu Server · Docker Compose · AdGuard Home · Uptime Kuma · Tailscale</sub>
+    </td>
+    <td valign="top">
+      <b><a href="https://github.com/Tempore-pro/wisp-bot">wisp-bot</a></b>
+      <img src="assets/badge-complete.svg" alt="Complete"><br>
+      A Discord bot that lets me talk to Claude Code on my desktop from my phone. One allowlisted user, scoped permissions, no open ports.<br>
+      <sub>Claude Code · Discord · tmux · Bun · Fedora</sub>
     </td>
   </tr>
 </table>
