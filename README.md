@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Harrison Cross: a glowing spirit tree with network roots, drifting wisps, and a swirling portal" src="assets/banner-dark.svg" width="100%">
+    <img alt="Harrison Cross: a glowing Japanese maple spirit tree with network roots, drifting wisps, and a swirling portal" src="assets/banner-dark.svg" width="100%">
   </picture>
 </p>
 
@@ -10,25 +10,31 @@ Hello world! I love tinkering with homelab projects, studying networking, and le
 
 ## ⚔️ Quest log
 
+<p align="center">
+  <a href="https://github.com/Tempore-pro/ai-study-plan">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tempore-pro/ai-study-plan/main/assets/quest-card-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tempore-pro/ai-study-plan/main/assets/quest-card-light.svg">
+      <img alt="Main quest: my AI study plan. A small maple tree that blossoms as I earn knowledge points, the plan's seven chapters as buds along a branch, and my progress. Opens the full skill tree." src="https://raw.githubusercontent.com/Tempore-pro/ai-study-plan/main/assets/quest-card-dark.svg" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><sub>🌳 The full skill tree, chapters and progress live in <a href="https://github.com/Tempore-pro/ai-study-plan"><b>ai-study-plan</b></a></sub></p>
+
 <table>
   <tr>
-    <td width="25%" valign="top">
-      <b>AI study plan</b><br>
-      <img src="assets/badge-main-quest.svg" alt="Main quest"><br><br>
-      Chapter 1 of 8: how models and agent loops work.<br>
-      ▰▱▱▱▱▱▱▱ 1/8
-    </td>
-    <td width="25%" valign="top">
+    <td width="33%" valign="top">
       <b>Homelab upgrades</b><br>
       <img src="assets/badge-side-quest.svg" alt="Side quest"><br><br>
       Automated backups and one dashboard for every service.
     </td>
-    <td width="25%" valign="top">
+    <td width="33%" valign="top">
       <b>Custom TV launcher</b><br>
       <img src="assets/badge-side-quest.svg" alt="Side quest"><br><br>
       A fast, ad-free home screen for my TV, designed by me and built with Claude Code.
     </td>
-    <td width="25%" valign="top">
+    <td width="33%" valign="top">
       <b>Local models</b><br>
       <img src="assets/badge-side-quest.svg" alt="Side quest"><br><br>
       Running AI models on my own GPU. First model is live (gpt-oss 20B through Ollama); benchmarks and a second model are next.
@@ -45,7 +51,7 @@ Hello world! I love tinkering with homelab projects, studying networking, and le
 
 - **CCNA v2.0** · unlocks after Network+
 - **roscoe-world** · unlocks after Local models
-- **Homelab ops agent** · unlocks after Chapter 4 of the study plan
+- **Homelab ops agent** · unlocks after chapter V of the study plan
 - **Home AI server** · needs two keys: Local models and NAS build
 
 ## 🏆 Completed quests
