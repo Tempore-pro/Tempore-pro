@@ -8,7 +8,7 @@
 
 Hello world! I love tinkering with homelab projects, studying networking, and learning to build with AI. I want to understand everything I build and keep it secure, and that's the idea behind every quest below.
 
-## ⚔️ Quest log
+## <img src="assets/icon-quest-log.svg" width="26" height="26" alt="" align="middle"> Quest log
 
 <p align="center">
   <a href="https://github.com/Tempore-pro/ai-study-plan">
@@ -42,19 +42,21 @@ Hello world! I love tinkering with homelab projects, studying networking, and le
   </tr>
 </table>
 
-## 📜 Upcoming quests
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-- **CompTIA Network+** · the vendor-neutral foundation before CCNA
-- **NAS build** · storage for the homelab
+## <img src="assets/icon-upcoming.svg" width="26" height="26" alt="" align="middle"> Upcoming quests
 
-## 🔒 Locked quests
+- <img src="assets/badge-upcoming.svg" alt="Upcoming" align="middle"> **CompTIA Network+** · the vendor-neutral foundation before CCNA
+- <img src="assets/badge-upcoming.svg" alt="Upcoming" align="middle"> **NAS build** · storage for the homelab
 
-- **CCNA v2.0** · unlocks after Network+
-- **roscoe-world** · unlocks after Local models
-- **Homelab ops agent** · unlocks after chapter V of the study plan
-- **Home AI server** · needs two keys: Local models and NAS build
+## <img src="assets/icon-locked.svg" width="26" height="26" alt="" align="middle"> Locked quests
 
-## 🏆 Completed quests
+- <img src="assets/badge-locked.svg" alt="Locked" align="middle"> **CCNA v2.0** · unlocks after Network+
+- <img src="assets/badge-locked.svg" alt="Locked" align="middle"> **roscoe-world** · unlocks after Local models
+- <img src="assets/badge-locked.svg" alt="Locked" align="middle"> **Homelab ops agent** · unlocks after chapter V of the study plan
+- <img src="assets/badge-locked.svg" alt="Locked" align="middle"> **Home AI server** · needs two keys: Local models and NAS build
+
+## <img src="assets/icon-completed.svg" width="26" height="26" alt="" align="middle"> Completed quests
 
 <table>
   <tr>
@@ -73,6 +75,14 @@ Hello world! I love tinkering with homelab projects, studying networking, and le
   </tr>
 </table>
 
-## 🌀 Portals
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-<a href="https://www.linkedin.com/in/harrison-cross-395106251"><img src="assets/portal-linkedin.svg" alt="LinkedIn"></a>
+## <img src="assets/icon-portals.svg" width="26" height="26" alt="" align="middle"> Portals
+
+<a href="https://www.linkedin.com/in/harrison-cross-395106251">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portal-linkedin.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/portal-linkedin-light.svg">
+    <img src="assets/portal-linkedin.svg" alt="LinkedIn" width="220">
+  </picture>
+</a>
